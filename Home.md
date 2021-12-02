@@ -9,3 +9,7 @@ inteGraph relies on generic Python components that are instantiated and assemble
 - inteGraph is used to create a trophic knowledge graph in the [GRATIN](https://github.com/nleguillarme/gratin) project.
 
 ## Quick Start
+
+1. Install Docker and Docker Compose
+1. Start inteGraph. On the command line:
+`make up`
