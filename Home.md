@@ -6,10 +6,24 @@ inteGraph relies on generic Python components that are instantiated and assemble
 
 ## Projects using inteGraph
 
-- inteGraph is used to create a trophic knowledge graph in the [GRATIN](https://github.com/nleguillarme/gratin) project.
+* inteGraph is used to create a trophic knowledge graph in the [GRATIN](https://github.com/nleguillarme/gratin) project.
 
 ## Quick Start
 
 1. Install Docker and Docker Compose
-1. Start inteGraph. On the command line:
-`make up`
+1. Clone the project: `git clone https://github.com/nleguillarme/inteGraph.git`
+1. Start inteGraph. In the inteGraph folder: `make up`
+
+## User guide
+
+* About inteGraph
+* inteGraph components
+* Setting up your project
+
+## Similar projects
+
+* [LDIF – Linked Data Integration Framework](http://ldif.wbsg.de/)
+* [ontology-data-pipeline](https://github.com/biocodellc/ontology-data-pipeline)
+
+
+
