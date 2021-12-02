@@ -19,6 +19,7 @@ inteGraph relies on generic Python components that are instantiated and assemble
 * About inteGraph
 * inteGraph components
 * [Setting up your project](Setting-up-your-projet)
+* Monitoring your pipeline using Apache Airflow
 
 ## Similar projects
 
