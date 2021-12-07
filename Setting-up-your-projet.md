@@ -37,4 +37,18 @@ The loader configuration file contains all the parameters required to connect in
 | user_name     | A valid user name |
 | user_password | The user password |
 
-## Adding a new source <!-- Data Source Configuration -->
+## Adding a new data source <!-- Data Source Configuration -->
+
+Each data source must have its own folder in the *sources* directory. 
+In the source folder, create a new directory called **config**. In this directory, create the source configuration file **config.yml** with the following parameters:
+
+| Field                | Description |
+| -------------------- | ------------- |
+| internal_id          | A unique ID, which will be used internally to monitor the integration job and keep track of the data provenance |
+| properties           | The path to a YAML file containing source-specific properties, see below for more details    |
+| file_location        | The path to the data source. This may be a local file or the URL of a remote file |
+| data_format          | The data format (at the moment, only "csv" is supported) |
+| delimiter            | If data format is "csv", the character used as field delimiter |
+| data_converter       | (Optional) The path to a python script implementing a data conversion function |
+| num_processes        | The number of parallel processes for data integration |
+| scheduleInterval     | The interval of time at which the source integration workflow gets triggered |
