@@ -27,6 +27,16 @@ In the inteGraph configuration file you can specify a properties file to further
 
 ## Loader configuration
 
+The loader configuration file contains all the parameters required to connect inteGraph to your triplestore. Most loader configuration files will look like this:
+
+| Field                | Description |
+| -------------------- | ------------- |
+| db            | The name of your triplestore is used to initialize the appropriate loader  |
+| db_host       | IP address of the host    |
+| db_port       | The triplestore port number |
+| user_name     | A valid user name |
+| user_password | The user password |
+
 ## Graph properties
 
 ## Adding a new source <!-- Data Source Configuration -->
