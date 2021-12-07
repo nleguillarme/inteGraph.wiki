@@ -25,7 +25,7 @@ In the inteGraph configuration file you can specify a properties file to further
 | provenance_graph_uri | The URI of the graph where the provenance information is stored   |
 | ontologies           | A list containing the paths to the ontologies the data will be aligned to |
 
-## Loader configuration
+### Loader configuration
 
 The loader configuration file contains all the parameters required to connect inteGraph to your triplestore. For most triplestores, your loader configuration file will contain the following parameters:
 
@@ -36,7 +36,5 @@ The loader configuration file contains all the parameters required to connect in
 | db_port       | The triplestore port number |
 | user_name     | A valid user name |
 | user_password | The user password |
-
-## Graph properties
 
 ## Adding a new source <!-- Data Source Configuration -->
