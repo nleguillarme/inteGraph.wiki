@@ -57,6 +57,38 @@ In the same directory, create a file that you can call **properties.yml**. This 
 
 ### Taxonomic mapper parameters
 
+```yaml
+taxonomic_mapper_conf :
+   prefix_file : mappings/prefix.yml
+   columns :
+     -
+        id_column : consumer_id
+        name_column : consumer_name
+        uri_column : consumer_uri
+        target_taxonomy : NCBI
+```
+
 ### Ontology-based mapper parameters
 
+```yaml
+entity_mapper_conf :
+   ontology : stwo
+   columns :
+     -
+        column_name : resource_name
+        uri_column : resource_uri
+     -
+        column_name : interaction_type
+        uri_column : interaction_type_uri
+```
+
 ### Manual mapper parameters
+
+```yaml
+manual_mapper_conf :
+   mapping_file : mappings/resources.yml
+   columns :
+     -
+        column_name : resource_name
+        uri_column : resource_uri
+```
