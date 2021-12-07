@@ -27,7 +27,7 @@ In the inteGraph configuration file you can specify a properties file to further
 
 ## Loader configuration
 
-The loader configuration file contains all the parameters required to connect inteGraph to your triplestore. Most loader configuration files will look like this:
+The loader configuration file contains all the parameters required to connect inteGraph to your triplestore. For most triplestores, your loader configuration file will contain the following parameters:
 
 | Field                | Description |
 | -------------------- | ------------- |
