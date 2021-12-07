@@ -44,7 +44,7 @@ In the data source folder, create a new directory called **config**. In this dir
 
 | Field                | Description   |
 | -------------------- | ------------- |
-| internal_id          | A unique ID, which will be used internally to monitor the integration job and keep track of the data provenance |
+| internal_id          | A unique ID, which will be used internally to identify the integration workflow and keep track of data provenance |
 | properties           | The path to a YAML file containing parameters for the data transformation components, see below for more details |
 | file_location        | The path to the data source. This may be a local file or the URL of a remote file |
 | data_format          | The data format (at the moment, only "csv" is supported) |
