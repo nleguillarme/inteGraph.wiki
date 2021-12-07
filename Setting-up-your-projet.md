@@ -53,7 +53,7 @@ In the data source folder, create a new directory called **config**. In this dir
 | num_processes        | The number of parallel processes for data integration |
 | scheduleInterval     | The interval of time at which the source integration workflow gets triggered |
 
-In the same directory, create a file that you can call **properties.yml**. This file will contain source-specific parameters for the data transformation components.
+In the same directory, create a file that you can call **properties.yml**. This file will contain source-specific parameters for the data transformation components. Currently
 
 ### Taxonomic mapper parameters
 
@@ -91,4 +91,11 @@ manual_mapper_conf :
      -
         column_name : resource_name
         uri_column : resource_uri
+```
+
+### Triplifier parameters
+
+```yaml
+triplifier_conf :
+   mapping_file : mappings/mapping.yml
 ```
