@@ -1,3 +1,5 @@
+# The `graph.cfg` file
+
 As a declarative approach to building knowledge graphs, `inteGraph` provides control over the creation and execution of semantic data integration pipelines using configuration files. The entrypoint of `inteGraph` is the graph configuration file `graph.cfg` which can contain the following sections:
 
 ## [core]
@@ -44,7 +46,7 @@ Each line in this section is a key-value pair `name=iri` where `name` will be u
 | --- | --- | --- |
 | `config` | The path to [Morph-KGC](https://github.com/morph-kgc/morph-kgc)'s configuration INI file. | **(required)** <br /> **Default:** `config.ini` |
 
-# An example of graph configuration file
+# An example of `graph.cfg`
 
 ```
 [core]
