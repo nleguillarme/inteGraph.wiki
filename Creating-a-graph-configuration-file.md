@@ -1,5 +1,3 @@
-# Creating a graph configuration file
-
 As a declarative approach to building knowledge graphs, `inteGraph` provides control over the creation and execution of semantic data integration pipelines using configuration files. The entrypoint of `inteGraph` is the graph configuration file `graph.cfg` which can contain the following sections:
 
 ### [core]
