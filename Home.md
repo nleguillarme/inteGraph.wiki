@@ -14,9 +14,9 @@
    1. [[Create the graph configuration file|Creating-a-graph-configuration-file]]
    1. (Optional) Configure connections to data sources
 1. Data source configuration
-   1. Create the source configuration file
-   1. Create mapping rules
+   1. [[Create the source configuration file|Creating-a-source-configuration-file]]
    1. (Optional) Create a script for data cleansing
+   1. Create mapping rules
 1. ETL pipeline execution and monitoring
 
 ## Similar projects
