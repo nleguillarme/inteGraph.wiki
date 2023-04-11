@@ -26,6 +26,8 @@ root/
 |   |   |-- mapping.xlsx
 ```
 
+We now detail the steps to create a biodiversity knowledge graph from heterogeneous data sources using `inteGraph`.
+
 1. Global configuration
    1. [[Create the graph configuration file|Creating-a-graph-configuration-file]]
    1. (Optional) Configure connections to data sources
