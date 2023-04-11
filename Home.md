@@ -32,7 +32,7 @@ This section contains configuration properties for connecting to the triplestore
 
 **GraphDB**
 
-The properties to be specified for loading data to a GraphDB repository are listed below. All of the properties are required.
+The properties to be specified for loading RDF data to a GraphDB repository are listed below. All of the properties are required.
 
 | Property | Description | Values
 | --- | --- | --- |
