@@ -11,7 +11,7 @@
 <!-- In this section, we show how to build a trophic knowledge graph from multiple data sources distributed on the web using `inteGraph`. -->
 
 1. Global configuration
-   1. [[Create the graph configuration file|graph-config]]
+   1. [[Create the graph configuration file|Creating-a-graph-configuration-file]]
    1. Create Morph-KGC's configuration file
    1. (Optional) Configure connections to data sources
 1. Data source configuration
