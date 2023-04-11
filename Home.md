@@ -14,35 +14,39 @@ In this section, we show how to build a trophic knowledge graph from multiple da
 
 As a declarative approach to building knowledge graphs, `inteGraph` provides control over the creation and execution of semantic data integration pipelines using configuration files. The entrypoint of `inteGraph` is the graph configuration file `graph.cfg` which can contain the following sections:
 
-#### [core]
+### [core]
 
 | Property | Description | Values
 | --- | --- | --- |
 | `base_iri` | The base IRI of the knowledge graph.<br />It will be used to generate a graph label IRI for each data source. | **(required)** |
 
-#### [sources]
+### [sources]
 
 | Property | Description | Values
 | --- | --- | --- |
 | `dir` | The path to the directory containing the configuration of the data sources.<br /> It can be absolute or relative to the directory containing `graph.cfg`. | **(required)** |
 
-#### [load]
+### [load]
 
 This section contains configuration properties for connecting to the triplestore.. The properties in this section vary depending on the triplestore implementation. The current version of `inteGraph` only supports [GraphDB](https://graphdb.ontotext.com/).
 
+**GraphDB**
+
+The properties to be specified for loading data to a GraphDB repository are listed below. All of the properties are required.
+
 | Property | Description | Values
 | --- | --- | --- |
-| `id` | The identifier of the triplestore implementation | **(required)** <br />**Values:** `graphdb` |
-| `conn_type` |    | **(required)** |
-| `host` |    | **(required)** |
-| `port` |    | **(required)** |
-| `user` |    | **(required)** |
-| `password` |    | **(required)** |
-| `repository` |    | **(required)** |
+| `id`         | The identifier of the triplestore implementation. | **Values:** `graphdb` |
+| `conn_type`  | The type of connection. | **Values:** `http` |
+| `host`       | The URL or IP of the host. | |
+| `port`       | The port number. | |
+| `user`       | The user login. The user should have read/write permissions to the repository. | |
+| `password`   | The user password.   | |
+| `repository` | The identifier of the target repository. | |
 
-#### [ontologies]
+### [ontologies]
 
-#### [morph]
+### [morph]
 
 
 
