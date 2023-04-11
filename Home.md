@@ -12,7 +12,6 @@
 
 1. Global configuration
    1. [[Create the graph configuration file|Creating-a-graph-configuration-file]]
-   1. [[Create Morph-KGC's configuration file|Configuring-Morph‐KGC]]
    1. (Optional) Configure connections to data sources
 1. Data source configuration
    1. Create the source configuration file
