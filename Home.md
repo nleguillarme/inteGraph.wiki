@@ -1,25 +1,50 @@
 # inteGraph
 
-inteGraph is a semantic data integration pipeline designed to help ecologists make the most of available biodiversity data, regardless of the initial format and location of these data. inteGraph receives data from multiple heterogeneous sources, converts these data into named RDF graphs and loads them into a triplestore to form an biodiversity knowledge graph.
+`inteGraph` is a semantic data integration toolbox designed to help ecologists make the most of available biodiversity data, regardless of the initial format and location of these data. `inteGraph` implements a declarative approach to building ETL pipelines that transform your biodiversity datasets into interoperable RDF graphs, minimizing the amount of manual effort and Semantic Web expertise required to integrate distributed (semi-)structured data sources into a biodiversity knowledge graph.
 
-inteGraph relies on generic Python components that are instantiated and assembled into dataset-specific workflows using a set of configuration files and RML mapping rules. Workflows are scheduled and monitored using Apache Airflow for flexibility, scalability and reliability.
-
-## Projects using inteGraph
-
-* inteGraph is used to create a trophic knowledge graph in the [GRATIN](https://github.com/nleguillarme/gratin) project.
-
-## Quick Start
-
-1. Install Docker and Docker Compose
-1. Clone the project: `git clone https://github.com/nleguillarme/inteGraph.git`
-1. Start inteGraph. In the inteGraph folder: `make up`
+<p align="center">
+<img src="https://i.ibb.co/kKJRxPY/high-level.png" width=70% height=70%>
+</p>
 
 ## User guide
 
-* About inteGraph
-* inteGraph components
-* [Setting up your project](Setting-up-your-projet)
-* Monitoring your pipeline using Apache Airflow
+In this section, we show how to build a trophic knowledge graph from multiple data sources distributed on the web using `inteGraph`.
+
+### Create the graph configuration file
+
+As a declarative approach to building knowledge graphs, `inteGraph` provides control over the creation and execution of semantic data integration pipelines using configuration files. The entrypoint of `inteGraph` is the graph configuration file `graph.cfg` which can contain the following sections:
+
+#### [core]
+
+| Property | Description | Values
+| --- | --- | --- |
+| `base_iri` | The base IRI of the knowledge graph.<br />It will be used to generate a graph label IRI for each data source. | **(required)** |
+
+#### [sources]
+
+| Property | Description | Values
+| --- | --- | --- |
+| `dir` | The path to the directory containing the configuration of the data sources.<br /> It can be absolute or relative to the directory containing `graph.cfg`. | **(required)** |
+
+#### [load]
+
+This section contains configuration properties for connecting to the triplestore.. The properties in this section vary depending on the triplestore implementation. The current version of `inteGraph` only supports [GraphDB](https://graphdb.ontotext.com/).
+
+| Property | Description | Values
+| --- | --- | --- |
+| `id` | The identifier of the triplestore implementation | **(required)** <br />**Values:** `graphdb` |
+| `conn_type` |    | **(required)** |
+| `host` |    | **(required)** |
+| `port` |    | **(required)** |
+| `user` |    | **(required)** |
+| `password` |    | **(required)** |
+| `repository` |    | **(required)** |
+
+#### [ontologies]
+
+#### [morph]
+
+
 
 ## Similar projects
 
