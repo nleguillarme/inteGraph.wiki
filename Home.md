@@ -48,7 +48,7 @@ The properties that need to be specified for loading RDF data into a GraphDB rep
 
 This section is **optional** and declares the ontologies that will be used for semantic annotation. 
 
-Each line in this section is a key-value pair `{name}={iri}` where `name` will be used as the ontology's internal identifier and `iri` is the ontology's IRI or a valid path to the ontology.
+Each line in this section is a key-value pair `name=iri` where `name` will be used as the ontology's internal identifier and `iri` is the ontology's IRI or a valid path to the ontology.
 
 **Example:** `sfwo=http://github.com/nleguillarme/soil_food_web_ontology/releases/latest/download/sfwo.owl`
 
