@@ -40,12 +40,6 @@ Each line in this section is a key-value pair `name=iri` where `name` will be u
 
 **Example:** `sfwo=http://github.com/nleguillarme/soil_food_web_ontology/releases/latest/download/sfwo.owl`
 
-## [morph]
-
-| Property | Description | Values
-| --- | --- | --- |
-| `config` | The path to [Morph-KGC](https://github.com/morph-kgc/morph-kgc)'s configuration INI file. | **(required)** <br /> **Default:** `config.ini` |
-
 # An example of `graph.cfg`
 
 ```
@@ -56,17 +50,14 @@ base_iri=http://leca.osug.fr/example
 dir=sources
 
 [load]
-id: graphdb
-conn_type: http
-host: 0.0.0.0
-port: 7200
-user: integraph
-password: iNtEGr@pH
-repository: example_repo
+id=graphdb
+conn_type=http
+host=0.0.0.0
+port=7200
+user=integraph
+password=iNtEgR@pH
+repository=example
 
 [ontologies]
-sfwo: http://github.com/nleguillarme/soil_food_web_ontology/releases/latest/download/sfwo.owl
-
-[morph]
-config: config-morph.ini
+sfwo=http://github.com/nleguillarme/soil_food_web_ontology/releases/latest/download/sfwo.owl
 ```
