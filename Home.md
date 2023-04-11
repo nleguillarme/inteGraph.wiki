@@ -3,7 +3,7 @@
 `inteGraph` is a semantic data integration toolbox designed to help ecologists make the most of available biodiversity data, regardless of the initial format and location of these data. `inteGraph` implements a declarative approach to building ETL pipelines that transform your biodiversity datasets into interoperable RDF graphs, minimizing the amount of manual effort and Semantic Web expertise required to integrate distributed (semi-)structured data sources into a biodiversity knowledge graph.
 
 <p align="center">
-<img src="https://i.ibb.co/kKJRxPY/high-level.png" width=70% height=70%>
+<img src="https://i.ibb.co/kKJRxPY/high-level.png" width=80% height=80%>
 </p>
 
 ## User guide
