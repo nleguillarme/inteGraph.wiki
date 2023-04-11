@@ -1,22 +1,22 @@
 As a declarative approach to building knowledge graphs, `inteGraph` provides control over the creation and execution of semantic data integration pipelines using configuration files. The entrypoint of `inteGraph` is the graph configuration file `graph.cfg` which can contain the following sections:
 
-### [core]
+## [core]
 
 | Property | Description | Values
 | --- | --- | --- |
 | `base_iri` | The base IRI of the knowledge graph.<br />It will be used to generate a graph label IRI for each data source. | **(required)** <br /> **Example:** `http://leca.osug.fr/example` |
 
-### [sources]
+## [sources]
 
 | Property | Description | Values
 | --- | --- | --- |
 | `dir` | The path to the directory containing the configuration of the data sources.<br /> It can be absolute or relative to the directory containing `graph.cfg`. | **(required)** <br /> **Default:** `sources` |
 
-### [load]
+## [load]
 
 This section contains configuration properties for connecting to the triplestore. The properties in this section vary depending on the triplestore implementation. The current version of `inteGraph` only supports [GraphDB](https://graphdb.ontotext.com/).
 
-**GraphDB**
+### GraphDB
 
 The properties that need to be specified for loading RDF data into a GraphDB repository are listed below. All properties are **required**.
 
@@ -30,7 +30,7 @@ The properties that need to be specified for loading RDF data into a GraphDB rep
 | `password`   | The user password.   | **Example:** `iNtEGr@pH` |
 | `repository` | The identifier of the target repository. | **Example:** `example_repo` |
 
-### [ontologies]
+## [ontologies]
 
 This section is **optional** and declares the ontologies that will be used for semantic annotation. 
 
@@ -38,13 +38,13 @@ Each line in this section is a key-value pair `name=iri` where `name` will be u
 
 **Example:** `sfwo=http://github.com/nleguillarme/soil_food_web_ontology/releases/latest/download/sfwo.owl`
 
-### [morph]
+## [morph]
 
 | Property | Description | Values
 | --- | --- | --- |
 | `config` | The path to [Morph-KGC](https://github.com/morph-kgc/morph-kgc)'s configuration INI file. | **(required)** <br /> **Default:** `config.ini` |
 
-## An example of graph configuration file
+# An example of graph configuration file
 
 ```
 [core]
