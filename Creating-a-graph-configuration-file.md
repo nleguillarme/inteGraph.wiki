@@ -29,7 +29,7 @@ The properties that need to be specified for loading RDF data into a GraphDB rep
 | `host`       | The URL or IP address of the host. | **Valid:** a URL or a IP address <br /> **Example:** `0.0.0.0` |
 | `port`       | The port number. | **Example:** `7200` (the default port for GraphDB) |
 | `user`       | The user login. <br /> The user should have read/write permissions to the repository. | **Example:** `integraph` |
-| `password`   | The user password.   | **Example:** `iNtEGr@pH` |
+| `password`   | The user password.   | **Example:** `iNtEgR@pH` |
 | `repository` | The identifier of the target repository. | **Example:** `example_repo` |
 
 ## [ontologies]
