@@ -37,6 +37,12 @@ The properties in the `[extract]` section vary depending on the data source type
 
 The properties in the `[transform]` section vary depending on the data format. Currently, `inteGraph` only supports [delimiter-separated formats](https://en.wikipedia.org/wiki/Delimiter-separated_values).
 
+| Property | Description | Values
+| --- | --- | --- |
+| `format` | The data format. | **(required)** <br /> **Valid:** `csv` |
+| `delimiter` | The field delimiter. | **(required)** <br /> **Example:** `"\t"` |
+| `chunksize` | This will split the data in chunks for parallel processing. | **(required)** <br /> **Example:** `1000` |
+
 ### [transform.cleanse]
 
 This section is **optional**. You can specify the path to an external script (Python or R script) containing dataset-specific data cleansing operations.
