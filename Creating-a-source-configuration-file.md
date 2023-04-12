@@ -71,3 +71,48 @@ To annotate an entity, add a new section `[transform.annotate.{entity_name}]` to
 | Property | Description | Values
 | --- | --- | --- |
 | `mapping` | The path to the spreadsheet containing mapping rules. <br /> See [[Creating mapping rules for your data\|Creating-mapping-rules-for-your-data]] | **(required)** <br /> **Example:** `mapping.xlsx` |
+
+# An example of `source.cfg`
+
+```
+[core]
+source_id=funfun
+
+[extract]
+
+[extract.file]
+file_path=https://github.com/traitecoevo/fungaltraits/releases/latest/download/funtothefun.csv
+
+[transform]
+format=csv
+delimiter=","
+chunksize=1000
+
+[transform.cleanse]
+script="clean.py"
+
+[transform.annotate]
+
+[transform.annotate.taxon]
+label=speciesMatched
+id=ifungorum_number
+source=ifungorum
+target=["ncbi"]
+with_mapping=true
+
+[transform.annotate.guild]
+label=guild_fg
+target=["sfwo", "mapping.yml"]
+with_mapping=false
+
+[transform.triplify]
+mapping=mapping.xlsx
+```
+
+This source configuration file defines an `inteGraph` ETL pipeline that consists of the following steps:
+1. Fetch the [fun<sup>fun</sup>](https://github.com/traitecoevo/fungaltraits) data file from the project's GitHub repository.
+1. Apply the cleansing operations defined in the script `clean.py` to the extracted data.
+1. Link taxa, identified by their scientific name (column `speciesMatched`) and Index Fungorum ID (column `ifungorum_number`), to their equivalent in the NCBI Taxonomy Database.
+1. Link fungal guild data (colum `guild_fg`) to the corresponding concepts in the [Soil Food Web Ontology](https://github.com/nleguillarme/soil_food_web_ontology). Semantic annotation is done using automatic similarity-based term matching first. The remaining unmatched data are then linked to the concepts in the target ontology using the user-defined mappings provided in the file `mapping.yml`.
+1. Transform the annotated data to a RDF knowledge graph using the mapping rules defined in the spreadsheet `mapping.xlsx`.
+1. The resulting named RDF graph is loaded to the triplestore specified in the graph configuration file `graph.cfg`.
