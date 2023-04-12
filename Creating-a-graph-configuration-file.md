@@ -1,4 +1,4 @@
-As a declarative approach to building knowledge graphs, `inteGraph` provides control over the creation and execution of semantic data integration pipelines using configuration files. The entrypoint of `inteGraph` is the graph configuration file `graph.cfg`.
+As a declarative approach to building knowledge graphs from multiple data sources, `inteGraph` provides control over the creation and execution of semantic data integration pipelines using configuration files. The entrypoint of `inteGraph` is the graph configuration file `graph.cfg`.
 
 # The `graph.cfg` file
 
