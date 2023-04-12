@@ -30,7 +30,7 @@ We now detail the steps to create a biodiversity knowledge graph from heterogene
 
 1. Global configuration
    1. [[Create the graph configuration file|Creating-a-graph-configuration-file]]
-   1. (Optional) Configure connections to data sources
+   1. (Optional) [[Configure connections to data sources|Configuring-connections-to-data sources]]
    1. (Optional) Ignore some sources
 1. Data source configuration
    1. [[Add a new data source|Creating-a-source-configuration-file]]
