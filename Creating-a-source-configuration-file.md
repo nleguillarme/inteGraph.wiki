@@ -28,7 +28,7 @@ The properties in the `[extract]` section vary depending on the data source type
 
 | Property | Description | Values
 | --- | --- | --- |
-| `conn_id` | The connection identifier.<br /> See [[Configuring connections to data sources\|Configuring-connections-to-data sources]]. | **(required)** |
+| `conn_id` | The connection identifier.<br /> See [[Configuring connections to data sources\|Configuring-connections-to-data-sources]]. | **(required)** |
 | `endpoint` | The endpoint to be called. | **(required)** |
 | `query` | The query. | **(required)** |
 | `limit` | The maximum number of results per page in case of paginated results. | **(optional)** |
