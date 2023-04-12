@@ -70,4 +70,4 @@ To annotate an entity, add a new section `[transform.annotate.{entity_name}]` to
 
 | Property | Description | Values
 | --- | --- | --- |
-| `mapping` | The path to the spreadsheet containing mapping rules. <br /> See [[Creating mapping rules for your data\|Creating-mapping-rules-for-your-data]] | **(required)** |
+| `mapping` | The path to the spreadsheet containing mapping rules. <br /> See [[Creating mapping rules for your data\|Creating-mapping-rules-for-your-data]] | **(required)** <br /> **Example:** `mapping.xlsx` |
