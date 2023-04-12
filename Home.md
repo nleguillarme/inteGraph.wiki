@@ -8,7 +8,7 @@
 
 ## User guide
 
-The structure of typical `inteGraph` project looks like the following:
+The structure of a typical `inteGraph` project looks like the following:
 
 ```
 root/
