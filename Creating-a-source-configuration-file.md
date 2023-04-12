@@ -54,4 +54,20 @@ Your script should follow a few rules to be handled correctly by `inteGraph`:
 
 ### [transform.annotate]
 
+This section allows you to associate a semantic annotator (or sequence of annotators) with a subset of your data describing a specific entity, e.g. a taxonomic entity, an ecological interaction, a trait name or value, etc. The role of semantic annotators is to match the entity with the concept in the target ontology/taxonomy that best capture its semantics, based on its IRI in the source taxonomy/ontology if available, and/or its label.
+
+To annotate an entity, add a new section `[transform.annotate.{entity_name}]` to your `source.cfg` file, with the following properties:
+
+| Property | Description | Values
+| --- | --- | --- |
+| `target` | A sequence of semantic annotators. | **(required)** <br /> **Valid**: <br />  - a taxonomy: `ncbi`, `gbif`, `ifungorum`, `eol` <br /> - an ontology declared in your `graph.cfg` <br />  - the path to a YAML file containing label-IRI mappings <br /> **Example:** `["ncbi", "sfwo", "mapping.yml"]` |
+| `id` | The name of the column containing the IRI of the entity in the source taxonomy/ontology. | **(optional)** |
+| `label` | The name of the column containing the label of the entity in the source taxonomy/ontology. | **(optional)** |
+| `source` | The name of the source taxonomy/ontology. | **(optional)** <br /> **Valid**: `ncbi`, `gbif`, `ifungorum`, `eol` |
+| `with_mapping` | For taxonomic entities, whether to search for matches in different taxonomies. | **(optional)** <br /> **Default**: `false` |
+
 ### [transform.triplify]
+
+| Property | Description | Values
+| --- | --- | --- |
+| `mapping` | The path to the spreadsheet containing mapping rules. See [[Creating mapping rules for your data|Creating-mapping-rules-for-your-data]] | **(required)** |
