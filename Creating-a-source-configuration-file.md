@@ -14,7 +14,7 @@ The source configuration file can contain the following sections:
 
 ## [extract]
 
-The properties in the `[extract]` section vary depending on the data source type. Currently, `inteGraph` supports the two types of data sources:
+The properties in the `[extract]` section vary depending on the data source type. Currently, `inteGraph` supports the following types of data sources:
 * **File-like data sources:** `inteGraph` can download files from remote or local data sources by specifying the local path or URL of the data file. Archive files, including compressed archives, are supported.
 * **REST-like data sources:** `inteGraph` can extract data from remote databases exposed through a web-based API by sending HTTP GET requests to the API endpoint. Paginated results are supported, as long as the API is using offset-based pagination (using the `limit` and `offset` query parameters).
 
@@ -50,11 +50,11 @@ This section is **optional**. You can specify the path to an external script (Py
 Your script should follow a few rules to be handled correctly by `inteGraph`:
 * The script should read input data from the file specified by the command line argument `--integraph_filepath`;
 * The script should write the cleansed data into the directory specified by the command line argument `--integraph_outputdir`;
-* The script should print the path to the cleansed data file on the standard output.
+* The last operation performed by your script should be to print the path to the cleansed data file to standard output.
 
 ### [transform.annotate]
 
-This section allows you to associate a semantic annotator (or sequence of annotators) with a subset of your data describing a specific entity, e.g. a taxonomic entity, an ecological interaction, a trait name or value, etc. The role of semantic annotators is to match the entity with the concept in the target ontology/taxonomy that best capture its semantics, based on its IRI in the source taxonomy/ontology if available, and/or its label.
+This section allows you to associate a semantic annotator (or a sequence of annotators) with a subset of your data describing a specific entity, e.g. a taxonomic entity, an ecological interaction, a trait name or value, etc. The role of semantic annotators is to match the entity with the concept in the target ontology/taxonomy that best capture its semantics, based on its IRI in the source taxonomy/ontology if available, and/or its label.
 
 To annotate an entity, add a new section `[transform.annotate.{entity_name}]` to your `source.cfg` file, with the following properties:
 
