@@ -1,4 +1,4 @@
-**Warning:** this documentation is obsolete ! To consult the latest version of the documentation, please visit [the homepage of the inteGraph project](https://nleguillarme.github.io/inteGraph/).
+**Warning: this documentation is obsolete ! To consult the latest version of the documentation, please visit [the homepage of the inteGraph project](https://nleguillarme.github.io/inteGraph/).**
 
 `inteGraph` helps you build a knowledge graph by integrating multiple data sources into a target ontology. Data sources can be (and often are) distributed on several machines, on the local network and/or on the web. To be suitable for automatic processing by `inteGraph`, data must be accessible in a (semi-)structured form, for instance as tabular (e.g. tables in relational databases or in CSV files) or hierarchical data (e.g. data in XML or JSON format).
 
